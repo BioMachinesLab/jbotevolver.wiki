@@ -6,21 +6,21 @@ The results can be analyzed even if the experiment has not yet terminated. For i
 
 The file tree allows you to navigate your filesystem in order to reach the experimental results quickly. Once inside the folder where the results are located, various files and folders that are available:
 
-- _showbest_current.conf --- loads the controllers for the current generation
-- _arguments.conf --- has a copy of the original configuration file used to execute the experiment
-- _generationnumber --- indicates the current generation number
-- _fitness.log saves the best, average and minimum fitness for the controllers of each generation
-- _restartevolution.conf --- this file can be used to resume an experiment that was interrupted (not with the GUI)
-- populations --- includes the serialized version of the controllers at each generation
-- show_best --- includes configuration files that allow you to quickly check the behavior of the best controllers at each generation
+* **_showbest_current.conf:** loads the best controller for the current generation
+* **_arguments.conf:** has a copy of the original configuration file used to execute the experiment
+* **_generationnumber:** indicates the current generation number
+* **_fitness.log:** saves the best, average and minimum fitness for the controllers of each generation
+* **_restartevolution.conf:** this file can be used to resume an experiment that was interrupted (not with the GUI)
+* **populations:** includes the serialized version of the controllers at each generation
+* **show_best:** includes configuration files that allow you to quickly check the behavior of the best controllers at each generation
 
 ### Edit/Load/Plot
 
 This set of buttons allows the user to:
 
-- Edit: edit the text in the configuration files
-- Load: load the configurations into memory an show them in the GUI's renderer
-- Plot fitness: plot a fitness graph of the best controllers in each generation in this folder. If the current folder has more than one experiment, it will plot the fitness graph of every experiment recursively and display it simultaneously, allowing a comparison of results.
+* **Edit:** edit the text in the configuration files
+* **Load:** load the configurations into memory an show them in the GUI's renderer
+* **Plot fitness:** plot a fitness graph of the best controllers in each generation in this folder. If the current folder has more than one experiment, it will plot the fitness graph of every experiment recursively and display it simultaneously, allowing a comparison of results.
 
 ### Extra arguments
 Sometimes it is useful to be able to change the configuration parameters of experiments. In this text area, it is possible to do so without modifying the existing configuration file. A special syntax allows you to override only some arguments.
