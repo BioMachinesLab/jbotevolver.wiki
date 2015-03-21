@@ -16,6 +16,6 @@ This page describes the available options for the DifferentialDriveRobot argumen
 
 * **distancewheels:** The distance between the wheels of the robot.
 
-* **color:** The color of the robot (black,blue,cyan,dark gray,gray,green,light gray,magneta,orange,pink,red,white,yellow)
+* **color:** The color of the robot.
 
 * **description:** The description or name of the robot, that can be used to distinguish between different types of robots for example.
