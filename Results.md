@@ -19,10 +19,13 @@ The file tree allows you to navigate your filesystem in order to reach the exper
 This set of buttons allows the user to:
 
 * **Edit:** edit the text in the configuration files
-* **Load:** load the configurations into memory an show them in the GUI's renderer
+* **Load:** load the select configuration file and show them in the GUI's renderer
+* **Compare Fitness:** shows a table with fitness of the best controller and the average fitness, of the selected experiments on the file tree (post evaluation file on the experiments folder is needed).
 * **Plot fitness:** plot a fitness graph of the best controllers in each generation in this folder. If the current folder has more than one experiment, it will plot the fitness graph of every experiment recursively and display it simultaneously, allowing a comparison of results.
+* **New Random Seed:** Generates new random seed and starts the preview of the simulation of the selected configuration file
 
 ### Extra arguments
+
 Sometimes it is useful to be able to change the configuration parameters of experiments. In this text area, it is possible to do so without modifying the existing configuration file. A special syntax allows you to override only some arguments.
 
 For instance, if we want to add more robots, we can add the following:
@@ -49,26 +52,33 @@ After changing one or more arguments, the experiment needs to be loaded again by
 
 In the right panel, it is possible to control various aspects of the current simulation:
 
-- Start: resumes the current simulation
-- Pause: pauses the current simulation
-- Plot Graph: plots the inputs/outputs of neural network-based controllers graphically over the course of one simulation
-- Sleep: adjusts the speed of the simulation (lower values result in a faster simulation)
-- Play position: allows the user to move to a particular point in time of the current simulation
+* **Start:** start the preview of the simulation of the selected configuration file 
+* **Pause:** pauses the preview of the simulation of the selected configuration file
+* **Plot Graph:** plots the inputs/outputs of neural network-based controllers graphically over the course of one simulation
+* **Sleep:** adjusts the speed of the simulation (lower values result in a faster simulation)
+* **Show Neural Network:** ...
+* **Export to Blender:** exports a script to be loaded on blender
+* **Control Step:** shows the current step of the simulation preview
+* **Fitness:** shows the fitness obtained by the controller running on the simulation preview, in which time step
 
 ### Shortcuts
 
 The GUI has a number of useful keyboard shortcuts. In Mac OS X, CTRL is replaced by CMD:
 
-- CTRL + ENTER: load file
-- CTRL + P: pause/resume
-- CTRL + S: start
-- CTRL + Left/Right: rewind/fast-forward
-- +/-: zoom in/zoom out
-- ALT + arrows: pan camera
+* **CTRL + ENTER:** load file
+* **CTRL + P:** pause/resume
+* **CTRL + S:** start
+* **CTRL + Left/Right:** rewind/fast-forward
+* **+/-:** zoom in/zoom out
+* **ALT + arrows:** pan camera
 
 ### Renderer
 
 The default renderer is the TwoDRenderer class, but different renderers can be easily implemented by extending the Renderer class. After implementing a new renderer, it can be loaded by changing the renderer classname in the ViewerMain class.
+
+```
+new CombinedGui(new String[]{"--gui","classname=ResultViewerGui,renderer=(classname=TwoDRendererDebug))"});
+```
 
 The results of a completed or in progress simulation can be seen by clicking on the Results tab.
 
