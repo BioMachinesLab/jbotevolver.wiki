@@ -1,6 +1,8 @@
-## Introduction
+# Configuration
 
-An evolution can be set up using the GUI of JBot Evolver. To launch the setup GUI navigate to the ViewerMain? class in the "evolutionaryrobotics" package. Add your content here.
+![JBotEvolver Configuration Panel](http://miguelduarte.pt/media/jbotwiki/configuration.png)
+
+An evolution can be set up using the GUI of JBotEvolver. To launch the setup GUI navigate to the **CombinedGui** class in the "evolutionaryrobotics" package and launch the program.
 
 ## Details
 
