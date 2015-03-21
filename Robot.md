@@ -1,6 +1,4 @@
-## Introduction
-
-This page describes the available options for the DifferentialDriveRobot argument.
+This page describes the available options for the *robot* argument.
 
 ## Options for Differential Drive Robot
 
