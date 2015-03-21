@@ -2,6 +2,8 @@
 
 An evolution can be set up using the GUI of JBotEvolver. To launch the setup GUI navigate to the **CombinedGui** class in the "evolutionaryrobotics" package and launch the program.
 
+You can use the **CombinedGUI** class which allows you to configure the experiment directly in an interactive way (see Wiki page on using the GUI). 
+
 ## Details
 
 ### Arguments
@@ -34,3 +36,22 @@ The selected sensors and actuators will appear in this section. Double click to 
 ## General Guidelines
 
 All arguments must be specified. Once an argument is selected, the corresponding options should be verified. Then click the "Add to File" button in order to confirm and add the selected items to the configuration file. Only certain combinations of the Sensor, Actuator, Environment, and EvaluationFunction? arguments are valid. To test if your configurations are valid, click on the "Test File" button. To run the simulation click "Run Evolution". See [here?] for information on the Evolution tab, and [here?] for information on viewing the results in the Results tab.
+
+# Running Evolutions without CombinedGui
+
+You can also setup the configuration file manually (see "Setting up an Evolution" wiki page), and run an evolution by creating using the existing **EvolverMain** class, where you only need to indicate the location of the file:
+
+```java
+new EvolverMain(new String[]{"configuration_file.conf"});
+```
+
+Alternatively, JBotEvolver can be used as a library. The following is an example of how an evolution can be manually ran by using various methods of JBotEvolver:
+
+```java
+JBotEvolver jBotEvolver = new JBotEvolver(args);
+TaskExecutor taskExecutor = TaskExecutor.getTaskExecutor(jBotEvolver, jBotEvolver.getArguments().get("--executor"));
+taskExecutor.start();
+Evolution evo = Evolution.getEvolution(jBotEvolver, taskExecutor, jBotEvolver.getArguments().get("--evolution"));
+evo.executeEvolution();
+taskExecutor.stopTasks();
+```
