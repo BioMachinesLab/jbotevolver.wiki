@@ -5,4 +5,8 @@ JBotEvolver is modular, and its core is composed of two different projects. If y
 
 # Setting up the Code
 
-Checkout both the JBotSim and JBotEvolver projects into your IDE. Make sure JBotSim is set as a dependency of JBotEvolver. When working with the simulator, it's a good practice to create a different project that depends on JBotEvolver. In this new project, you can extend the simulator without cluttering the core codebase. You can then load your new classes transparently in the configuration files.
+1. Checkout both the JBotSim and JBotEvolver projects into your IDE
+2. Set JBotSim is set as a dependency of JBotEvolver (if it's done automatically already)
+3. That's it! Run the **CombinedGui** class and check if the simulator runs
+
+Optionally, you should create a separate project that depends both on JBotSim and JBotEvolver in order extend the simulator without changing the core classes. You can then load your new classes transparently in the configuration files, *as long as the program's entry point is in your project*. This means that in your project you should create a class that instantiates the class **CombinedGui** from JBotEvolver.
