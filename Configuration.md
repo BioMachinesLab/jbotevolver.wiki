@@ -2,7 +2,7 @@
 
 An evolution can be set up using the GUI of JBotEvolver. To launch the setup GUI navigate to the **CombinedGui** class in the "evolutionaryrobotics" package and launch the program.
 
-You can use the **CombinedGUI** class which allows you to configure the experiment directly in an interactive way (see Wiki page on using the GUI). 
+You can use the **CombinedGUI** class which allows you to configure the experiment directly in an interactive way. 
 
 ## Details
 
