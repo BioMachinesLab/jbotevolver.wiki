@@ -1,8 +1,8 @@
-*  [Home](https://github.com/BioMachinesLab/jbotevolver/wiki/home)
-*  Using the GUI
- *  Configuration 
- *  Evolution
- *  Results
-*  Configuration Files
- *  Robot
- *  Environment
+*  [Home](https://github.com/BioMachinesLab/jbotevolver/wiki/Home)
+*  [Using the GUI](https://github.com/BioMachinesLab/jbotevolver/wiki/Using-the-GUI)
+ *  [Configuration](https://github.com/BioMachinesLab/jbotevolver/wiki/Configuration) 
+ *  [Evolution](https://github.com/BioMachinesLab/jbotevolver/wiki/Evolution)
+ *  [Results](https://github.com/BioMachinesLab/jbotevolver/wiki/Results)
+*  [Configuration Files](https://github.com/BioMachinesLab/jbotevolver/wiki/Configuration-Files)
+ *  [Robot](https://github.com/BioMachinesLab/jbotevolver/wiki/Robot)
+ *  [Environment](https://github.com/BioMachinesLab/jbotevolver/wiki/Environment)
