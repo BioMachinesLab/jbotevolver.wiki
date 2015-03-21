@@ -76,7 +76,7 @@ The GUI has a number of useful keyboard shortcuts. In Mac OS X, CTRL is replaced
 
 The default renderer is the TwoDRenderer class, but different renderers can be easily implemented by extending the Renderer class. After implementing a new renderer, it can be loaded by changing the renderer classname in the ViewerMain class.
 
-```
+```java
 new CombinedGui(new String[]{"--gui","classname=ResultViewerGui,renderer=(classname=TwoDRendererDebug))"});
 ```
 
