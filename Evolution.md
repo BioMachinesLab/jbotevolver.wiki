@@ -5,6 +5,7 @@ In the Evolution panel, you can see the progress of an ongoing evolution. The ev
 * through the Configuration panel by clicking the "Run Evolution" button
 * programmatically without a GUI, using the code that can be found in the **EvolverMain** class
 ```java
+String[] ags = new String[]{"configuration_file.conf"};
 JBotEvolver jBotEvolver = new JBotEvolver(args);
 TaskExecutor taskExecutor = TaskExecutor.getTaskExecutor(jBotEvolver, jBotEvolver.getArguments().get("--executor"));
 taskExecutor.start();
