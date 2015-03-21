@@ -13,13 +13,17 @@ Checkout both the JBotSim and JBotEvolver projects into your IDE. Make sure JBot
 
 After you setup a configuration file (see "Setting up an Evolution" wiki page), you can run an evolution by creating using the existing EvolverMain? class, where you only need to indicate the location of the file:
 
-`new EvolverMain(new String[]{"configuration_file.conf"});`
+```
+new EvolverMain(new String[]{"configuration_file.conf"});
+```
 
 Alternatively, JBotEvolver can be used as a library. The following is an example of how an evolution can be manually ran by using various methods of JBotEvolver:
 
-`JBotEvolver jBotEvolver = new JBotEvolver(args);
+```
+JBotEvolver jBotEvolver = new JBotEvolver(args);
 TaskExecutor taskExecutor = TaskExecutor.getTaskExecutor(jBotEvolver, jBotEvolver.getArguments().get("--executor"));
 taskExecutor.start();
 Evolution evo = Evolution.getEvolution(jBotEvolver, taskExecutor, jBotEvolver.getArguments().get("--evolution"));
 evo.executeEvolution();
-taskExecutor.stopTasks();`
+taskExecutor.stopTasks();
+```
