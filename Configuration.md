@@ -9,7 +9,7 @@ You can use the **CombinedGUI** class which allows you to configure the experime
 ### Arguments
 * **Output Name:** The name of the folder that will contain the results of this simulation.
 
-* **Robot:** Currently only DifferentialDriveRobot is available. See [[here](https://github.com/BioMachinesLab/jbotevolver/wiki/DifferentialDriveRobot-Options)] for differential drive robot. The front of this robot is indicated by the head of the arrow.
+* **Robot:** Currently only DifferentialDriveRobot is available. See [[here](https://github.com/BioMachinesLab/jbotevolver/wiki/Robot)] for differential drive robot. The front of this robot is indicated by the head of the arrow.
 
 * **Sensor:** The type of sensor that will be used by the selected Robot. See [here?] for more on the available sensors and their options.
 
