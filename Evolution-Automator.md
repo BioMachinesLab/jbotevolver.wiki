@@ -105,7 +105,7 @@ Below we can find an example of a functioning Automator configuration file. Note
 
 # Running a complex experiment on Conillon
 
-The advantage of using EvolutionAutomator and Conillon is that we can leave experiments running for long periods of time without having to -manage the start of new experiments or running post-evaluations manually. In order to do this, it is necessary to:
+The advantage of using EvolutionAutomator and Conillon is that we can leave experiments running for long periods of time without having to manage the start of new experiments or running post-evaluations manually. In order to do this, it is necessary to:
 
 * Generate a runnable jar of the EvolutionAutomator project. Make sure that the project includes all the necessary projects (JBotSim, JBotEvolver, and any other you use)
 * Copy the jar and the configuration file to computer that can access Conillon
