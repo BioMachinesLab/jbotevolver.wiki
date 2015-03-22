@@ -1,4 +1,4 @@
-In this page we compiled a few items that are important for someone that is starting out with JBotEvolver.
+In this page we compiled a few items that are useful for someone that is starting out with JBotEvolver.
 
 ## Creating your project
 
