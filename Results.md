@@ -60,7 +60,6 @@ In the right panel, it is possible to control various aspects of the current sim
 * **Pause:** pauses the preview of the simulation of the selected configuration file
 * **Plot Graph:** plots the inputs/outputs of neural network-based controllers graphically over the course of one simulation
 * **Sleep:** adjusts the speed of the simulation (lower values result in a faster simulation)
-* **Show Neural Network:** ...
 * **Export to Blender:** exports a script to be loaded on blender
 * **Control Step:** shows the current step of the simulation preview
 * **Fitness:** shows the fitness obtained by the controller running on the simulation preview, in which time step
@@ -78,7 +77,7 @@ The GUI has a number of useful keyboard shortcuts. In Mac OS X, CTRL is replaced
 
 ### Renderer
 
-The default renderer is the TwoDRenderer class, but different renderers can be easily implemented by extending the Renderer class. After implementing a new renderer, it can be loaded by changing the renderer classname in the ViewerMain class.
+Renderer is the responsible for drawing the graphical part of the simulation, such as the environment, robots, preys and so on. The default renderer is the TwoDRenderer class, but different renderers can be easily implemented by extending the Renderer class. After implementing a new renderer, it can be loaded by changing the renderer classname in the ViewerMain class.
 
 ```java
 new CombinedGui(new String[]{"--gui","classname=ResultViewerGui,renderer=(classname=TwoDRendererDebug))"});
