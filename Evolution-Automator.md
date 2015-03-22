@@ -2,7 +2,7 @@ EvolutionAutomator is a side-project that was created to facilitate launching co
 
 Below is a general overview of the Automator's configuration file:
 
-```sh
+```c++
 %runs:5
 %maxevolutions:1
 
