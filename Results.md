@@ -26,7 +26,7 @@ This set of buttons allows the user to:
 * **Load:** load the select configuration file and show them in the GUI's renderer
 * **Compare Fitness:** shows a table with fitness of the best controller and the average fitness, of the selected experiments on the file tree (post evaluation file on the experiments folder is needed).
 * **Plot fitness:** plot a fitness graph of the best controllers in each generation in this folder. If the current folder has more than one experiment, it will plot the fitness graph of every experiment recursively and display it simultaneously, allowing a comparison of results.
-* **New Random Seed:** Generates new random seed and starts the preview of the simulation of the selected configuration file
+* **New Random Seed:** Generates a new random seed and starts the preview of the simulation of the selected configuration file
 
 ### Extra arguments
 
