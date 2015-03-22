@@ -12,7 +12,4 @@ JBotEvolver is mainly based around a process known as *artificial evolution*. We
 
 ## Videos
 
-[![Evolution and Robots - How to create artificial brains for machines](http://img.youtube.com/vi/K4EPsM2JuC8/0.jpg)](http://www.youtube.com/watch?v=K4EPsM2JuC8)
-
-
-
+* [Evolution and Robots - How to create artificial brains for machines](http://www.youtube.com/watch?v=K4EPsM2JuC8)
