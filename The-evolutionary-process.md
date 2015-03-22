@@ -10,4 +10,9 @@ JBotEvolver is mainly based around a process known as *artificial evolution*. We
 * M. Duarte, A. L. Christensen and S. Oliveira, "**Towards artificial evolution of complex behaviors observed in insect colonies**", in 15th Portuguese Conference on Artificial Intelligence, 2011, pp. 153-167. [pdf](http://miguelduarte.pt/media/publications/duarte2011epia.pdf)
 * T. Rodrigues, M. Duarte, S. M. Oliveira, A. L. Christensen, "**What you choose to see is what you get: an experiment with learnt sensory modulation in a robotic foraging task**", in Proceedings of the 16th European Conference on the Applications of Evolutionary Computation, Springer, Berlin, Germany, 2014, pp. 789-801. [pdf](http://miguelduarte.pt/media/publications/rodrigues2014modulation.pdf)
 
+## Videos
+
+[![Evolution and Robots - How to create artificial brains for machines](http://img.youtube.com/vi/K4EPsM2JuC8/0.jpg)](http://www.youtube.com/watch?v=K4EPsM2JuC8)
+
+
 
