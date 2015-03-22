@@ -10,7 +10,7 @@
  *  [Sensors](https://github.com/BioMachinesLab/jbotevolver/wiki/Sensors)
  *  [Actuators](https://github.com/BioMachinesLab/jbotevolver/wiki/Actuators)
  *  [Controllers](https://github.com/BioMachinesLab/jbotevolver/wiki/Controllers)
- *  [Evolution](https://github.com/BioMachinesLab/jbotevolver/wiki/Evolution)
+ *  [Evolution(ary algorithm)](https://github.com/BioMachinesLab/jbotevolver/wiki/Evolutionary-Algorithm)
  *  [Population](https://github.com/BioMachinesLab/jbotevolver/wiki/Population)
  *  [Evaluation Function](https://github.com/BioMachinesLab/jbotevolver/wiki/Evaluation-Function)
  *  [Task Executor](https://github.com/BioMachinesLab/jbotevolver/wiki/Task-Executor)
