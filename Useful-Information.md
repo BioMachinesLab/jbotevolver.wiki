@@ -7,3 +7,11 @@ In this page we compiled a few items that are important for someone that is star
 # Random numbers
 
 ...
+
+# Random seeds
+
+...
+
+# Number of samples
+
+...
