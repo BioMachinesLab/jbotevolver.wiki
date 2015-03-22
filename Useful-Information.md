@@ -1,5 +1,9 @@
 In this page we compiled a few items that are important for someone that is starting out with JBotEvolver.
 
+# Creating your project
+
+...
+
 # Random numbers
 
 ...
