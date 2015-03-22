@@ -4,7 +4,7 @@ In order to create a different environment, the Environment class should be exte
 
 Two main functions are needed for the environment to work properly:
 
-# setup(Simulator simulator)
+# setup
 
 This function should **always** call the setup function defined in the super Environment class, since it executes instructions necessary for the simulation to start correctly. After calling super.setup, you are free to create any object that should be placed in the environment, as well as move the robots around for the start of the simulation.
 
@@ -26,7 +26,7 @@ public void setup(Simulator simulator) {
 }
 ```
 
-# update(Simulator simulator)
+# update
 
 The update function is called every timestep (control cycle) of the simulation, and allows you to make checks regarding the status of the environment or make changes. For instance, if the robot brings a prey to the nest, you might want to teleport the prey to a different position, or if the robot goes to a specific part of the environment, you might want to trigger an event.
 
