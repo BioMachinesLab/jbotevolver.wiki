@@ -15,3 +15,7 @@ In this page we compiled a few items that are important for someone that is star
 # Number of samples
 
 ...
+
+# Real-time debug
+
+...
