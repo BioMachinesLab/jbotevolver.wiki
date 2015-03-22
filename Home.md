@@ -9,6 +9,6 @@ JBotEvolver is a Java-based open-source and versatile simulation platform for ed
 
 1. Checkout both the JBotSim and JBotEvolver projects into your IDE
 2. Set JBotSim is set as a dependency of JBotEvolver (if it's done automatically already)
-3. That's it! Run the **CombinedGui** class and check if the simulator runs
+3. That's it\! Run the **CombinedGui** class and check if the simulator runs
 
-Optionally, you should create a separate project that depends both on JBotSim and JBotEvolver in order extend the simulator without changing the core classes. You can then load your new classes transparently in the configuration files, *as long as the program's entry point is in your project*. This means that in your project you should create a class that instantiates the class **CombinedGui** from JBotEvolver. More detailed instructions can be found on the [Useful Informations page](https://github.com/BioMachinesLab/jbotevolver/wiki/Home/Useful-Informations).
+It is recommended the creation of a separate project that depends both on JBotSim and JBotEvolver in order extend the simulator without changing the core classes. More detailed instructions can be found on the [Useful Information page](https://github.com/BioMachinesLab/jbotevolver/wiki/Home/Useful-Information). 
