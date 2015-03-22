@@ -1,37 +1,37 @@
 In this page we compiled a few items that are important for someone that is starting out with JBotEvolver.
 
-# Creating your project
+## Creating your project
 
 ...
 
-# Random numbers
+## Random numbers
 
 ...
 
-# Random seeds
+## Random seeds
 
 ...
 
-# Number of samples
+## Number of samples
 
 ...
 
-# Real-time debug
+## Real-time debug
 
 ...
 
-# Fitness Plot
+## Fitness Plot
 
 ...
 
-# Neural Activations Plot
+## Neural Activations Plot
 
 ...
 
-# Resume an evolution
+## Resume an evolution
 
 ...
 
-# Fitness Function Bootstrap
+## Fitness Function Bootstrap
 
 ...
