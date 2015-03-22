@@ -44,3 +44,20 @@ public void update(Simulator simulator) {
 	}
 }
 ```
+
+## Programmed Robots
+
+If needed pre-programmed robots can also be added to the environment using the following code:
+
+```java
+//Reads the choosen argument from the configuration file
+Arguments programmedRobotArguments = simulator.getArguments().get("--programmedrobots");
+//Create the robot with the previous arguments
+Robot robot = Robot.getRobot(simulator, programmedRobotArguments);
+//Sets the controller for the robot
+robot.setController(new StayStoppedController(simulator, robot, programmedRobotArguments));
+//Sets the new robot position
+robot.setPosition(new Vector2d(-0.15, 0.04));
+//Add the programmed robot to the environment
+addRobot(robot);
+```
