@@ -1,5 +1,7 @@
 Experiments in JBotEvolver are configured through the use of plain-text configuration files. These configuration files have a specific syntax, have a .conf extension, and are composed of several sets of *arguments*. The advantage of using plain-text is that files are lightweight, command-line editable, and human-readable.
 
+While it is possible to configure experiments manually, it is recommended that the [Configuration GUI](https://github.com/BioMachinesLab/jbotevolver/wiki/Configuration) is used to create the file in an interactive way.
+
 Each set of arguments in the configuration file starts with a "--" identifier:
 
 ```sh
