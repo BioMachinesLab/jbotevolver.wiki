@@ -1,12 +1,12 @@
-This page describes the available options for the *robot* argument.
+This page describes the available options for the *robot* argument. This argument specifies the type of robot, as well as its sensors and actuators.
 
 ## Options for Differential Drive Robot
 
-* **x:** The starting horizontal position of the robot relative to the center of the environment.
+* **x:** The starting horizontal position of the robot relative to the center of the environment. Some environments might ignore this setting and place the robot in different positions.
 
-* **y:** The starting vertical position of the robot relative to the center of the environment.
+* **y:** The starting vertical position of the robot relative to the center of the environment.  Some environments might ignore this setting and place the robot in different positions.
 
-* **numberOfRobots:** The number of robots that will appear during this simulation. All robots will start in the same position specified by the x and y options. For guidance on how to initialize robots in different locations, see [here?].
+* **numberOfRobots:** The number of robots that will appear during this simulation. All robots will start in the same position specified by the x and y options. Some environments might ignore this setting and place the robots in different positions.
 
 * **radius:** The radius of the robot.
 
