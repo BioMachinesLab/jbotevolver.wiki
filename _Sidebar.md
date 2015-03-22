@@ -7,3 +7,4 @@
  *  [Robot](https://github.com/BioMachinesLab/jbotevolver/wiki/Robot)
  *  [Environment](https://github.com/BioMachinesLab/jbotevolver/wiki/Environment)
 *  [Useful Information](https://github.com/BioMachinesLab/jbotevolver/wiki/Useful-Information)
+*  [Evolution Automator](https://github.com/BioMachinesLab/jbotevolver/wiki/Evolution-Automator)
