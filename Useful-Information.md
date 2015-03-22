@@ -27,3 +27,11 @@ In this page we compiled a few items that are important for someone that is star
 # Neural Activations Plot
 
 ...
+
+# Resume an evolution
+
+...
+
+# Fitness Function Bootstrap
+
+...
