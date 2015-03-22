@@ -1,4 +1,5 @@
 *  [Home](https://github.com/BioMachinesLab/jbotevolver/wiki/Home)
+*  [The Evolutionary Process](https://github.com/BioMachinesLab/jbotevolver/wiki/The-Evolutionary-Process)
 *  [Using the GUI](https://github.com/BioMachinesLab/jbotevolver/wiki/Using-the-GUI)
  *  [Configuration](https://github.com/BioMachinesLab/jbotevolver/wiki/Configuration) 
  *  [Evolution](https://github.com/BioMachinesLab/jbotevolver/wiki/Evolution)
