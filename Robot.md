@@ -1,4 +1,4 @@
-This page describes the available options for the *robot* argument. This argument specifies the type of robot, as well as its sensors and actuators.
+This page describes the available options for the **robot** argument. This argument specifies the type of robot, as well as its sensors and actuators.
 
 ## Options for Differential Drive Robot
 
