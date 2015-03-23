@@ -46,7 +46,7 @@ The getFitness method is called on the end of the each generation and should ret
 An example of this method for a foraging task could be:
 
 ```java
-//@Override
+@Override
 	public double getFitness() {
 		return fitness + numberOfFoodForaged;
 	}
