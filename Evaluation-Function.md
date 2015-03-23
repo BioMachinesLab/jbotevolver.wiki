@@ -1,4 +1,4 @@
-The evaluation argument specifies which Evaluation Function class will be loaded during simulation, and what arguments will be used to create it. The evaluation function refers to the function according to which offspring will be chosen to reproduce.
+The **evaluation argument** specifies which Evaluation Function class will be loaded during simulation, and what arguments will be used to create it. The evaluation function refers to the function according to which offspring will be chosen to reproduce.
 
 In order to create a different evaluation function, the EvaluationFunction class should be extended. By convention, we append the word "EvaluationFunction" to the class name of new evaluation function, such as ForagingEvaluationFunction, for instance.
 
