@@ -38,3 +38,16 @@ Below is an example of a fitness function for a foraging task:
 		numberOfFoodForaged = ((RoundForageEnvironment)(simulator.getEnvironment())).getNumberOfFoodSuccessfullyForaged();
 	}
 ```
+
+## getFitness
+
+The getFitness method is called on the end of the each generation and should return the final fitness of the evolving controller. In this method the return value can be simply the fitness obtained during the current generation or can be the fitness obtain plus something, for example the number of preys consumed. 
+
+An example of this method for a foraging task could be:
+
+```java
+//@Override
+	public double getFitness() {
+		return fitness + numberOfFoodForaged;
+	}
+```
