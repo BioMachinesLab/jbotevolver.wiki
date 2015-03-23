@@ -37,6 +37,8 @@ public void update(Simulator simulator) {
 }
 ```
 
+It is important to understand that the update function is called *every timestep*. This means that there are several strategies to calculate the fitness score. One alternative is to calculate a small contribution at every timestep. This will give you an average of the performance of the controller over all timesteps of the simulation. The other alternative is to calculate the fitness only at the end. This will give you less information about *what* the robots did, not *how* they did it, which might make evolution more difficult in some cases.
+
 ## getFitness
 
 The getFitness method is called on the end of the each sample and should return the final fitness of the evolving controller. In this method the return value can be simply the fitness obtained during the current timestep, or it can be the result of some calculation.
