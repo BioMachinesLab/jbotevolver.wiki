@@ -12,7 +12,7 @@ To know more about the bootstrap problem, see [here](https://github.com/BioMachi
 Below is an example of a fitness function for a foraging task:
 
 ```java
-@Override
+	@Override
 	public void update(Simulator simulator) {			
 		int numberOfRobotsWithPrey       = 0;
 		int numberOfRobotsBeyondForbidenLimit       = 0;
