@@ -17,3 +17,41 @@ This page describes the available options for the **--robots** argument. This ar
 * **color:** The color of the robot.
 
 * **description:** The description or name of the robot, that can be used to distinguish between different types of robots for example.
+
+## Sensors and Actuators
+
+Sensors and actuators can be added to the configuration file by specifying an identifier, the sensor/actuator classname, its id, and its arguments.
+
+## Arguments example
+
+``
+--robots
+ 	classname=simulation.robot.DifferentialDriveRobot,
+	sensors=(
+		PreyCarriedSensor_1=(
+			classname=simulation.robot.sensors.PreyCarriedSensor,
+			id=1
+		),
+		SimpleNestSensor_2=(
+			classname=simulation.robot.sensors.SimpleNestSensor,
+			range=2,
+			numbersensors=4,
+			id=2
+		),
+		SimplePreySensor_3=(
+			classname=simulation.robot.sensors.PreySensor,
+			numbersensors=4,
+			id=3
+		)
+	),
+	actuators=(
+		TwoWheelActuator_1=(
+			classname=simulation.robot.actuators.TwoWheelActuator,
+			id=1
+		),
+		PreyPickerActuator_2=(
+			classname=simulation.robot.actuators.PreyPickerActuator,
+			id=2
+		)
+	)
+``
