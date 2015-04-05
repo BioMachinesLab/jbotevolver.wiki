@@ -5,13 +5,13 @@ While it is possible to configure experiments manually, it is recommended that t
 Each set of arguments in the configuration file starts with a "--" identifier:
 
 ```sh
---argumentname argument1=value1, argument2=value2
+--argumentname argument1=value1,argument2=value2
 ```
 
 JBotEvolver checks for specific sets of arguments in order to setup an experiments, such as *--robots*, *--environment*, *--controllers*, etc. These sets of arguments are parsed and then used to change the way the experiment will run without having to recompile the code. Below is an example of arguments that will load a specific environment with particular options:
 
 ```sh
---environment classname=ExampleEnvironment, usepreys=1, preydistance=2.0
+--environment classname=ExampleEnvironment,usepreys=1,preydistance=2.0
 ```
 
 The *classname* argument indicates which Environment class will be loaded through Java's Reflection API. This allows us to create new elements for the simulation without having to register them in central provider. After loading the class, the other arguments can be used to change the class's configuration. In the example, we change the width and height of the environment. In order to use these values, we have to read them in the constructor of the environment:
