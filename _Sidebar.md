@@ -5,7 +5,7 @@
  *  [Evolution Panel](https://github.com/BioMachinesLab/jbotevolver/wiki/Evolution-Panel)
  *  [Results Panel](https://github.com/BioMachinesLab/jbotevolver/wiki/Results-Panel)
 *  [Configuration Files](https://github.com/BioMachinesLab/jbotevolver/wiki/Configuration-Files)
- *  [Robot](https://github.com/BioMachinesLab/jbotevolver/wiki/Robot)
+ *  [Robots](https://github.com/BioMachinesLab/jbotevolver/wiki/Robots)
  *  [Environment](https://github.com/BioMachinesLab/jbotevolver/wiki/Environment)
  *  [Sensors](https://github.com/BioMachinesLab/jbotevolver/wiki/Sensors)
  *  [Actuators](https://github.com/BioMachinesLab/jbotevolver/wiki/Actuators)
