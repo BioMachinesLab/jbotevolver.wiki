@@ -2,11 +2,11 @@ This page describes the available options for the **--robots** argument. This ar
 
 ## Options for Differential Drive Robot
 
-* **x:** The starting horizontal position of the robot relative to the center of the environment. Some environments might ignore this setting and place the robot in different positions.
+* **x:** The starting horizontal position of the robot relative to the center of the environment. Some environments might ignore this setting and place the robot in different positions. Default is 0.
 
-* **y:** The starting vertical position of the robot relative to the center of the environment.  Some environments might ignore this setting and place the robot in different positions.
+* **y:** The starting vertical position of the robot relative to the center of the environment.  Some environments might ignore this setting and place the robot in different positions. Default is 0.
 
-* **numberofrobots:** The number of robots that will appear during this simulation. All robots will start in the same position specified by the x and y options. Some environments might ignore this setting and place the robots in different positions.
+* **numberofrobots:** The number of robots that will appear during this simulation. All robots will start in the same position specified by the x and y options. Some environments might ignore this setting and place the robots in different positions. Default is 1.
 
 * **radius:** The radius of the robot.
 
@@ -26,31 +26,33 @@ Sensors and actuators can be added to the configuration file by specifying an id
 
 ```
 --robots
- 	classname=simulation.robot.DifferentialDriveRobot,
+ 	classname=DifferentialDriveRobot,
+	x=0,
+	y=0,
+	numberofrobots=1,
 	sensors=(
 		PreyCarriedSensor_1=(
-			classname=simulation.robot.sensors.PreyCarriedSensor,
+			classname=PreyCarriedSensor,
 			id=1
 		),
 		SimpleNestSensor_2=(
-			classname=simulation.robot.sensors.SimpleNestSensor,
+			classname=SimpleNestSensor,
 			range=2,
 			numbersensors=4,
 			id=2
 		),
 		SimplePreySensor_3=(
-			classname=simulation.robot.sensors.PreySensor,
+			classname=PreySensor,
 			numbersensors=4,
 			id=3
 		)
 	),
 	actuators=(
-		TwoWheelActuator_1=(
-			classname=simulation.robot.actuators.TwoWheelActuator,
+		TwoWheelActuator_1=(classname=TwoWheelActuator,
 			id=1
 		),
 		PreyPickerActuator_2=(
-			classname=simulation.robot.actuators.PreyPickerActuator,
+			classname=PreyPickerActuator,
 			id=2
 		)
 	)
