@@ -1,4 +1,4 @@
-The **environment** argument specifies which Environment class will be loaded during simulation, and what arguments will be used to create it. The environment refers to the physical space where the robots move during a simulation, and can have other physical objects, such as a nest, preys, walls, etc.
+The **--environment** argument specifies which Environment class will be loaded during simulation, and what arguments will be used to create it. The environment refers to the physical space where the robots move during a simulation, and can have other physical objects, such as a nest, preys, walls, etc.
 
 In order to create a different environment, the Environment class should be extended. By convention, we append the word "Environment" to the class name of new environments, such as SquareEnvinronment, for instance.
 
