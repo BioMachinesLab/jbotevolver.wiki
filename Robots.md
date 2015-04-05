@@ -24,7 +24,7 @@ Sensors and actuators can be added to the configuration file by specifying an id
 
 ## Arguments example
 
-``
+```
 --robots
  	classname=simulation.robot.DifferentialDriveRobot,
 	sensors=(
@@ -54,4 +54,4 @@ Sensors and actuators can be added to the configuration file by specifying an id
 			id=2
 		)
 	)
-``
+```
