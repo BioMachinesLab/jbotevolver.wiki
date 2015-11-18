@@ -60,7 +60,6 @@ In the right panel, it is possible to control various aspects of the current sim
 * **Pause:** pauses the preview of the simulation of the selected configuration file
 * **Plot Graph:** plots the inputs/outputs of neural network-based controllers graphically over the course of one simulation
 * **Sleep:** adjusts the speed of the simulation (lower values result in a faster simulation)
-* **Export to Blender:** exports a script to be loaded on blender
 * **Control Step:** shows the current step of the simulation preview
 * **Fitness:** shows the fitness obtained by the controller running on the simulation preview, in which time step
 
