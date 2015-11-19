@@ -13,4 +13,3 @@
  *  [Task Executor](https://github.com/BioMachinesLab/jbotevolver/wiki/Task-Executor)
 *  [Useful Information](https://github.com/BioMachinesLab/jbotevolver/wiki/Useful-Information)
 *  [Evolution Automator](https://github.com/BioMachinesLab/jbotevolver/wiki/Evolution-Automator)
-*  [Conillon](https://github.com/BioMachinesLab/jbotevolver/wiki/Conillon)
